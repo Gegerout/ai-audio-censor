@@ -7,7 +7,13 @@ requires-python = ">=3.11"
 dependencies = []
 
 [dependency-groups]
+agent = [
+    "httpx>=0.28.1",
+    "openai>=3.63.0",
+    "pydantic-settings>=2.15.0",
+]
 dev = [
+    { include-group = "agent" },
     "asgi-lifespan>=2.1.0",
     "httpx>=0.28.1",
     "pre-commit>=4.6.2",
